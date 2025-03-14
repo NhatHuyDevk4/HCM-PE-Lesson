@@ -1,0 +1,12 @@
+
+
+.nameImage{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.nameImage img{
+    width: 200px;
+}
