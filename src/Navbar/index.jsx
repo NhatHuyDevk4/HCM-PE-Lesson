@@ -10,9 +10,10 @@ const NavbarLayout = () => {
                 <Container>
                     <Nav className="me-auto">
                         <Nav.Link href="/">Home</Nav.Link>
-                        <Nav.Link href="/dashboard">Dashboard</Nav.Link>
-                        <Nav.Link href="/contact">Contact</Nav.Link>
-                        <Nav.Link href="/management">Management</Nav.Link>
+                        <Nav.Link href="/qe123123/all-lessons">All Lessons</Nav.Link>
+                        <Nav.Link href="/qe123123/completed-lesson">Completed Lessons</Nav.Link>
+                        <Nav.Link href="/add">Add</Nav.Link>
+                        {/* <Nav.Link href="/management">Management</Nav.Link> */}
                     </Nav>
                 </Container>
             </Navbar>

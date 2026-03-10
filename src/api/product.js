@@ -3,8 +3,7 @@ import axios from "axios"
 const apiUrl = import.meta.env.VITE_API_URL
 
 
-
-export const getAllStudents = async () => {
+export const getAllproducts = async () => {
     try {
         const response = await axios.get(apiUrl);
         return response.data
@@ -13,7 +12,7 @@ export const getAllStudents = async () => {
     }
 }
 
-export const getStudentById = async (id) => {
+export const getproductById = async (id) => {
     try {
         const response = await axios.get(`${apiUrl}/${id}`);
         return response.data
@@ -22,7 +21,7 @@ export const getStudentById = async (id) => {
     }
 }
 
-export const createStudent = async (request) => {
+export const createproduct = async (request) => {
     try {
         const response = await axios.post(`${apiUrl}`, request);
         return response.data
@@ -31,7 +30,7 @@ export const createStudent = async (request) => {
     }
 }
 
-export const deleteStudentById = async (id) => {
+export const deleteproductById = async (id) => {
     try {
         const response = await axios.delete(`${apiUrl}/${id}`);
         return response.data
@@ -40,7 +39,7 @@ export const deleteStudentById = async (id) => {
     }
 }
 
-export const updateStudent = async (id,request) => {
+export const updateproduct = async (id, request) => {
     try {
         const response = await axios.put(`${apiUrl}/${id}`, request);
         console.log(response)
